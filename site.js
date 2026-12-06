@@ -1,6 +1,6 @@
 // ===== Edit these and every page updates =====
 const SITE = {
-  store: "https://YOURSTORE.tebex.io",           // Tebex store link
+  store: "https://rust-server-xljs9q.tebex.store",           // Tebex store link
   discord: "https://discord.gg/VC8T9ZjZkP",       // Discord invite
   email: "support@playrustaholic.com",
   price: "$9.99",                                 // Supporter price
