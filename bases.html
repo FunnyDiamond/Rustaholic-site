@@ -26,7 +26,9 @@
   .base .stats { display: flex; gap: 14px; font-size: 13px; color: var(--dim); flex-wrap: wrap; }
   .base .stats b { color: var(--text); }
   .base .code { display: flex; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; margin-top: 4px; }
+  .base .code { cursor: pointer; }
   .base .code code { flex: 1; padding: 9px 12px; font-family: ui-monospace, Consolas, monospace; font-size: 14px; background: var(--bg); }
+  .base .code:hover code { color: var(--teal-hi); }
   .base .code button { border: 0; background: var(--teal); color: #fff; padding: 0 14px; cursor: pointer; font-family: "Oswald", sans-serif; text-transform: uppercase; letter-spacing: .04em; }
   .base .code button:hover { background: var(--teal-hi); }
   .empty { color: var(--dim); padding: 40px 0; }
@@ -116,9 +118,9 @@
               <span><b>${b.pieces}</b> pieces</span>
               ${b.stages > 1 ? `<span><b>${b.stages}</b> stages</span>` : ""}
             </div>
-            <div class="code"><code>/load ${esc(b.code)}</code><button>Copy</button></div>
+            <div class="code" title="Click to copy"><code>/load ${esc(b.code)}</code><button>Copy</button></div>
           </div>`;
-        card.querySelector("button").addEventListener("click", () => copyText("/load " + b.code));
+        card.querySelector(".code").addEventListener("click", () => copyText("/load " + b.code));
         gallery.appendChild(card);
       });
       if (data.updated) document.getElementById("updated").textContent = "Updated " + new Date(data.updated * 1000).toLocaleString();
