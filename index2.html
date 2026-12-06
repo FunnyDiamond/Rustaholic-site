@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rustaholic | Community Game Servers</title>
+<meta name="description" content="Rustaholic is a community running custom game servers built for building, testing ideas and playing modes you won't find anywhere else.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/oswald@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/oswald@5/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/600.css">
+<link rel="stylesheet" href="style.css">
+<script src="site.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="index.html"><i></i>Rustaholic</a>
+    <nav>
+      <a class="active" href="index.html">Home</a>
+      <a href="rust-build.html">Rust Build</a>
+      <a class="discord-link" href="#">Discord</a>
+      <a class="btn small store-link" href="#">Store</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="tag">Community game servers</span>
+    <h1>Play. Build. Test.<br><span>Get hooked.</span></h1>
+    <p class="lead">Rustaholic is a small community running custom game servers, made by players for players. We build the tools and modes we always wanted: creative building, testing ideas, and fun you won't find on other servers. Everything is free to play.</p>
+    <div class="connect">
+      <a class="btn" href="#servers">See our servers</a>
+      <a class="btn ghost discord-link" href="#">Join the Discord</a>
+    </div>
+  </div>
+</section>
+
+<section id="servers">
+  <div class="wrap">
+    <div class="head">
+      <h2>Our servers</h2>
+      <p>Each server has its own page with how to join, features and rules.</p>
+    </div>
+    <div class="servers">
+      <div class="card live">
+        <span class="status on">Online now</span>
+        <h3>Rust Build Server</h3>
+        <div class="meta"><span>Rust</span><span>Creative</span><span>Free plots</span></div>
+        <p>Your own plot the moment you join. Build anything with no resources, save and share bases, and test raids, turrets and farms.</p>
+        <div class="actions">
+          <a class="btn" href="rust-build.html">View server</a>
+          <a class="btn ghost" href="#" onclick="copyIp('rustbuild');return false;">Copy connect</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="head">
+      <h2>Why Rustaholic</h2>
+    </div>
+    <div class="about">
+      <div class="feature"><h3>Custom made</h3><p>Our tools and menus are built from scratch for our servers, not copied from a pack.</p></div>
+      <div class="feature"><h3>Free to play</h3><p>Every feature is free. Supporting is optional and only gets you cosmetics.</p></div>
+      <div class="feature"><h3>Always improving</h3><p>We update often and listen to the community. Ideas from Discord really do get added.</p></div>
+      <div class="feature"><h3>Fair and friendly</h3><p>Active admins, simple rules, and no tolerance for cheaters or griefers.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="support">
+  <div class="wrap">
+    <div class="support">
+      <div>
+        <div class="head" style="margin-bottom:0"><h2>Support Rustaholic</h2></div>
+        <ul>
+          <li>Green Supporter tag in chat</li>
+          <li>Supporter badge on your saved bases</li>
+          <li>Helps pay for hosting and new servers</li>
+        </ul>
+        <a class="btn store-link" href="#">Visit the store</a>
+        <p class="note" style="margin-top:14px">Every perk is cosmetic. Nothing gives a gameplay advantage.</p>
+      </div>
+      <div class="badge-big">
+        <span class="chip">Supporter</span>
+        <div style="font-family:Oswald,sans-serif;font-size:44px;margin:16px 0 2px"><span class="price">$9.99</span> <small style="font-size:18px;color:var(--dim)">/ month</small></div>
+        <p class="note">Cancel any time.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>© <span class="year"></span> Rustaholic. Not affiliated with Facepunch Studios.</div>
+    <div class="links">
+      <a href="rust-build.html">Rust Build</a>
+      <a class="discord-link" href="#">Discord</a>
+      <a class="store-link" href="#">Store</a>
+      <a class="email-link" href="#">support@playrustaholic.com</a>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast">Copied</div>
+</body>
+</html>
