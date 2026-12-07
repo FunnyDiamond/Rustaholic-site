@@ -167,3 +167,43 @@
   .card .meta span { font-size: 12px; color: var(--dim); border: 1px solid var(--line); padding: 2px 8px; border-radius: 3px; }
   .card .actions { display: flex; gap: 10px; flex-wrap: wrap; }
   .about { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+
+  /* ===== Sub-tabs (inside a server's pages) ===== */
+  .subtabs { border-bottom: 1px solid var(--line); background: var(--bg2); position: sticky; top: 64px; z-index: 9; }
+  .subtabs .wrap { display: flex; gap: 6px; overflow-x: auto; }
+  .subtabs a {
+    font-family: "Oswald", sans-serif; text-transform: uppercase; letter-spacing: .04em; font-size: 15px;
+    color: var(--dim); padding: 14px 16px; border-bottom: 3px solid transparent; white-space: nowrap;
+  }
+  .subtabs a:hover { color: var(--text); }
+  .subtabs a.active { color: var(--text); border-bottom-color: var(--copper); }
+
+  /* ===== Text pages (rules, legal, contact) ===== */
+  .doc { max-width: 820px; }
+  .doc h2 { font-size: 30px; margin: 46px 0 14px; display: flex; align-items: center; gap: 12px; scroll-margin-top: 90px; }
+  .doc h2::before { content: ""; width: 5px; height: 26px; background: var(--copper); }
+  .doc h2:first-child { margin-top: 0; }
+  .doc h3 { font-size: 18px; color: var(--copper-hi); margin: 24px 0 8px; }
+  .doc p, .doc li { color: #c9d4d2; font-size: 15.5px; }
+  .doc p { margin-bottom: 12px; }
+  .doc ul, .doc ol { margin: 0 0 14px 22px; display: grid; gap: 6px; }
+  .doc a { color: var(--teal-hi); }
+  .doc .updated { color: var(--dim); font-size: 13px; margin-bottom: 20px; }
+  .toc { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 34px; }
+  .toc a { border: 1px solid var(--line); padding: 6px 14px; border-radius: 3px; font-size: 14px; color: var(--text); }
+  .toc a:hover { border-color: var(--teal); }
+  .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-bottom: 20px; }
+  .contact-grid .feature a { color: var(--teal-hi); word-break: break-all; }
+
+  /* ===== Packages ===== */
+  .packages { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+  .package { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 28px; display: flex; flex-direction: column; gap: 14px; }
+  .package.featured { border-color: rgba(43,161,150,.6); background: linear-gradient(170deg, rgba(43,161,150,.10), var(--panel) 50%); }
+  .package .chip { align-self: flex-start; padding: 5px 12px; color: #fff; border-radius: 3px; font-family: "Oswald", sans-serif; text-transform: uppercase; font-size: 14px; }
+  .package .cost { font-family: "Oswald", sans-serif; font-size: 42px; line-height: 1; }
+  .package .cost small { font-size: 17px; color: var(--dim); }
+  .package ul { list-style: none; display: grid; gap: 9px; flex: 1; }
+  .package li { display: flex; gap: 10px; }
+  .package li::before { content: "■"; color: var(--teal); font-size: 11px; margin-top: 5px; }
+  .note-box { margin-top: 28px; padding: 18px 20px; border: 1px solid var(--line); border-radius: 6px; color: var(--dim); font-size: 14px; background: var(--bg2); }
+  .note-box a { color: var(--teal-hi); }

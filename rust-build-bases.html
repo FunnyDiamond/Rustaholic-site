@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Community Bases | Rust Build Server | Rustaholic</title>
+<meta name="description" content="The most liked bases on the Rustaholic Rust build server. Load any of them in game with its code.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/oswald@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/oswald@5/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/600.css">
+<link rel="stylesheet" href="style.css">
+<script src="site.js"></script>
+<style>
+  .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 18px; }
+  .base { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; display: flex; flex-direction: column; }
+  .base .pic { aspect-ratio: 16 / 10; background: linear-gradient(160deg, rgba(200,116,58,.18), rgba(43,161,150,.12)); display: flex; align-items: center; justify-content: center; position: relative; }
+  .base .pic img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .base .pic .none { font-family: "Oswald", sans-serif; font-size: 42px; color: rgba(200,116,58,.5); }
+  .base .rank { position: absolute; top: 10px; left: 10px; background: rgba(0,0,0,.7); padding: 2px 10px; border-radius: 3px; font-family: "Oswald", sans-serif; color: var(--copper-hi); }
+  .base .star { position: absolute; top: 10px; right: 10px; background: rgba(0,0,0,.7); padding: 2px 10px; border-radius: 3px; font-size: 12px; color: #ff7b72; }
+  .base .body { padding: 16px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+  .base h3 { font-size: 20px; }
+  .base .by { color: var(--dim); font-size: 13px; }
+  .base .desc { color: var(--dim); font-size: 14px; flex: 1; }
+  .base .stats { display: flex; gap: 14px; font-size: 13px; color: var(--dim); flex-wrap: wrap; }
+  .base .stats b { color: var(--text); }
+  .base .code { display: flex; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; margin-top: 4px; cursor: pointer; }
+  .base .code code { flex: 1; padding: 9px 12px; font-family: ui-monospace, Consolas, monospace; font-size: 14px; background: var(--bg); }
+  .base .code:hover code { color: var(--teal-hi); }
+  .base .code button { border: 0; background: var(--teal); color: #fff; padding: 0 14px; cursor: pointer; font-family: "Oswald", sans-serif; text-transform: uppercase; letter-spacing: .04em; }
+  .base .code button:hover { background: var(--teal-hi); }
+  .empty { color: var(--dim); padding: 40px 0; }
+  .updated { color: var(--dim); font-size: 13px; margin-top: 24px; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="index.html"><i></i>Rustaholic</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a class="active" href="rust-build.html">Build Server</a>
+      <a href="rules.html">Rules</a>
+      <a href="contact.html">Contact</a>
+      <a class="discord-link" href="#">Discord</a>
+      <a class="btn small store-link" href="#">Store</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero page-hero">
+  <div class="wrap">
+    <span class="tag">Rust Build Server</span>
+    <h1>Community <span>Bases</span></h1>
+    <p class="lead">The most liked bases on our build server. Copy a code, join, and type it in chat to load the base onto your own plot.</p>
+  </div>
+</section>
+
+<div class="subtabs">
+  <div class="wrap">
+      <a href="rust-build.html">Overview</a>
+      <a class="active" href="rust-build-bases.html">Community Bases</a>
+      <a href="rust-build-store.html">Supporter</a>
+      <a href="rules.html#rust-build">Server Rules</a>
+  </div>
+</div>
+
+<section style="padding-top:50px">
+  <div class="wrap">
+    <div class="gallery" id="gallery"></div>
+    <p class="empty" id="empty" hidden>No community bases yet. Be the first: build something, take a picture, save it as public with a good name, and collect some likes.</p>
+    <p class="updated" id="updated"></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>© <span class="year"></span> Rustaholic. Not affiliated with, endorsed by, or connected to Facepunch Studios.</div>
+    <div class="links">
+      <a href="rules.html">Rules</a>
+      <a href="contact.html">Contact</a>
+      <a href="legal.html#terms">Terms</a>
+      <a href="legal.html#refunds">Refunds</a>
+      <a href="legal.html#privacy">Privacy</a>
+      <a class="email-link" href="#">support@playrustaholic.com</a>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast">Copied</div>
+<script>
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])); }
+  function copyText(text) {
+    const done = () => { const t = document.getElementById("toast"); t.classList.add("show"); setTimeout(() => t.classList.remove("show"), 1400); };
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(done).catch(done); else done();
+  }
+  fetch("featured.json", { cache: "no-store" })
+    .then(r => r.ok ? r.json() : { bases: [] })
+    .catch(() => ({ bases: [] }))
+    .then(data => {
+      const bases = data.bases || [];
+      const gallery = document.getElementById("gallery");
+      if (bases.length === 0) { document.getElementById("empty").hidden = false; return; }
+      bases.forEach((b, i) => {
+        const card = document.createElement("div");
+        card.className = "base";
+        const pic = b.photo ? `<img src="${esc(b.photo)}" alt="${esc(b.name)}" loading="lazy">` : `<span class="none">R</span>`;
+        const star = b.badge ? `<span class="star">★ ${esc(b.badge)}</span>` : "";
+        card.innerHTML = `
+          <div class="pic">${pic}<span class="rank">#${i + 1}</span>${star}</div>
+          <div class="body">
+            <h3>${esc(b.name)}</h3>
+            <div class="by">by ${esc(b.creator)}</div>
+            <div class="desc">${esc(b.description || "")}</div>
+            <div class="stats">
+              <span>♥ <b>${b.likes}</b></span>
+              <span>Loaded <b>${b.loads}</b></span>
+              <span><b>${b.pieces}</b> pieces</span>
+              ${b.stages > 1 ? `<span><b>${b.stages}</b> stages</span>` : ""}
+            </div>
+            <div class="code" title="Click to copy"><code>/load ${esc(b.code)}</code><button>Copy</button></div>
+          </div>`;
+        card.querySelector(".code").addEventListener("click", () => copyText("/load " + b.code));
+        gallery.appendChild(card);
+      });
+      if (data.updated) document.getElementById("updated").textContent = "Updated " + new Date(data.updated * 1000).toLocaleString();
+    });
+</script>
+</body>
+</html>
