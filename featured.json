@@ -1,19 +1,4 @@
 {
-  "updated": 1796722310,
-  "bases": [
-    {
-      "code": "EGNA3",
-      "name": "Fuck FPS",
-      "description": "KYS",
-      "creator": "Koneko Toujou @Bandit",
-      "badge": "",
-      "likes": 1,
-      "loads": 0,
-      "pieces": 909,
-      "stages": 1,
-      "size": 15,
-      "created": 1796536258,
-      "photo": "bases/egna3.jpg"
-    }
-  ]
+  "updated": 1796722475,
+  "bases": []
 }
