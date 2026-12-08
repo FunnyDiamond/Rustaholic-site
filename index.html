@@ -74,6 +74,32 @@
   </div>
 </section>
 
+<section id="creators" style="display:none">
+  <div class="wrap">
+    <div class="head"><h2>Featured creators</h2></div>
+    <p class="note" style="margin:-8px 0 20px;color:var(--dim)">Creators who play and build with us. Go show them some love.</p>
+    <div class="about" id="creator-list"></div>
+  </div>
+</section>
+<script>
+// creators.json is updated by the game server (/promo). The section stays hidden until there's someone in it.
+fetch('creators.json?' + Date.now()).then(r => r.ok ? r.json() : []).then(list => {
+  if (!Array.isArray(list) || !list.length) return;
+  const box = document.getElementById('creator-list');
+  list.forEach(c => {
+    const url = /^https?:\/\//i.test(c.link) ? c.link : 'https://' + c.link;
+    const card = document.createElement('a');
+    card.className = 'feature';
+    card.href = url; card.target = '_blank'; card.rel = 'noopener';
+    card.style.textDecoration = 'none';
+    const h = document.createElement('h3'); h.textContent = c.name;
+    const p = document.createElement('p'); p.textContent = c.link.replace(/^https?:\/\//i, '');
+    card.append(h, p); box.append(card);
+  });
+  document.getElementById('creators').style.display = '';
+}).catch(() => {});
+</script>
+
 <section>
   <div class="wrap">
     <div class="support">
