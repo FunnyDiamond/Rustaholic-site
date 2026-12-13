@@ -1,6 +1,7 @@
 // ===== Edit these and every page updates =====
 const SITE = {
   store: "https://rustaholic.tebex.store",
+  supporter: "https://rustaholic.tebex.store/package/7859925",
   discord: "https://discord.gg/n89SnaBfVC",
   email: "support@playrustaholic.com",
   business: "contact@playrustaholic.com",
@@ -27,6 +28,7 @@ function copy(text, msg) {
 
 function fill() {
   $$(".store-link").forEach(a => { a.href = SITE.store; a.target = "_blank"; a.rel = "noopener"; });
+  $$(".supporter-link").forEach(a => { a.href = SITE.supporter; a.target = "_blank"; a.rel = "noopener"; });
   $$(".discord-link").forEach(a => { a.href = SITE.discord; a.target = "_blank"; a.rel = "noopener"; });
   $$(".email-link").forEach(a => { a.href = "mailto:" + SITE.email; if (!a.dataset.keep) a.textContent = SITE.email; });
   $$(".biz-link").forEach(a => { a.href = "mailto:" + SITE.business; if (!a.dataset.keep) a.textContent = SITE.business; });
