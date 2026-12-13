@@ -32,9 +32,15 @@ function fill() {
   $$(".biz-link").forEach(a => { a.href = "mailto:" + SITE.business; if (!a.dataset.keep) a.textContent = SITE.business; });
   $$(".ip-text").forEach(el => { el.textContent = "client.connect " + SITE.ip; });
   $$(".steam-link").forEach(a => { a.href = "steam://connect/" + SITE.ip; });
-  $$(".copy-ip").forEach(b => b.addEventListener("click", () => copy("client.connect " + SITE.ip, "Copied. Paste it in F1")));
+  $$(".copy-ip").forEach(b => b.addEventListener("click", () => copy("client.connect " + SITE.ip, "Copied, paste it in F1")));
   $$("[data-copy]").forEach(b => b.addEventListener("click", () => copy(b.dataset.copy)));
   $$(".year").forEach(el => { el.textContent = new Date().getFullYear(); });
+  const drop = $(".drop"), dropBtn = $(".drop-btn");
+  if (dropBtn) {
+    dropBtn.addEventListener("click", e => { e.stopPropagation(); dropBtn.setAttribute("aria-expanded", drop.classList.toggle("open")); });
+    document.addEventListener("click", e => { if (!drop.contains(e.target)) { drop.classList.remove("open"); dropBtn.setAttribute("aria-expanded", false); } });
+    document.addEventListener("keydown", e => { if (e.key === "Escape") { drop.classList.remove("open"); dropBtn.setAttribute("aria-expanded", false); } });
+  }
   const burger = $(".burger"), menu = $(".menu");
   if (burger) burger.addEventListener("click", () => {
     const open = menu.classList.toggle("open");
@@ -70,7 +76,7 @@ function loadBases(target, limit) {
     .then(r => r.ok ? r.json() : { bases: [] }).catch(() => ({ bases: [] }))
     .then(data => {
       const bases = (data.bases || []).slice(0, limit || 999);
-      if (!bases.length) { box.innerHTML = `<div class="empty">No shared bases yet. Build something, take a photo, and share it from the Bases tab in game. The most liked ones show up here.</div>`; box.classList.remove("gallery"); return; }
+      if (!bases.length) { box.innerHTML = `<div class="empty">No bases here yet. Save a public base with a photo in game and it can show up here.</div>`; box.classList.remove("gallery"); return; }
       bases.forEach((b, i) => {
         const card = document.createElement("article");
         card.className = "base";
@@ -84,7 +90,7 @@ function loadBases(target, limit) {
             <div class="stats"><span>♥ <b>${b.likes}</b></span><span>Loaded <b>${b.loads}</b>×</span><span><b>${b.pieces}</b> pieces</span>${b.stages > 1 ? `<span><b>${b.stages}</b> stages</span>` : ""}</div>
             <button class="copy" type="button"><code>/load ${esc(b.code)}</code><span>Copy</span></button>
           </div>`;
-        $(".copy", card).addEventListener("click", () => copy("/load " + b.code, "Copied. Paste it in game chat"));
+        $(".copy", card).addEventListener("click", () => copy("/load " + b.code, "Copied, paste it in game chat"));
         box.appendChild(card);
       });
       const up = $("#updated");
@@ -108,7 +114,7 @@ function loadCreators(target, emptyText) {
         const url = /^https?:\/\//i.test(c.link) ? c.link : "https://" + c.link;
         const a = document.createElement("a");
         a.className = "creator"; a.href = url; a.target = "_blank"; a.rel = "noopener";
-        a.innerHTML = `<span class="av">${esc((c.name || "?")[0].toUpperCase())}</span><div><b>${esc(c.name)}</b><span>${esc(c.link.replace(/^https?:\/\//i, ""))}</span></div>`;
+        a.innerHTML = `<span class="av">${esc((c.name || "?")[0].toUpperCase())}</span><div><b>${esc(c.name)}</b>${c.about ? `<span class="about">${esc(c.about)}</span>` : ""}<span>${esc(c.link.replace(/^https?:\/\//i, ""))}</span></div>`;
         box.appendChild(a);
       });
     });

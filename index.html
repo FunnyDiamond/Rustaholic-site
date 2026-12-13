@@ -17,14 +17,14 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/big-shoulders-display@5/800.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/600.css">
-<link rel="stylesheet" href="/style.css">
-<script src="/site.js"></script>
+<link rel="stylesheet" href="/style.css?v=5">
+<script src="/site.js?v=5"></script>
 </head>
 <body>
 <header class="top">
   <div class="wrap">
     <a class="logo" href="/" aria-label="Rustaholic home"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="1" y="1" width="24" height="24" rx="2" fill="none" stroke="#c8743a" stroke-width="2"/><path d="M7 19V7h7a4 4 0 0 1 0 8H7m7 0 5 4" fill="none" stroke="#e8904f" stroke-width="2.4" stroke-linejoin="round"/></svg>Rustaholic</a>
-    <nav class="menu" aria-label="Main"><a href="/rust-build">Build Server</a><a href="/how-to-play">How to Play</a><a href="/rust-build-bases">Bases</a><a href="/creators">Creators</a><a href="/rust-build-store">Supporter</a><a href="/rules">Rules</a><a href="/contact">Help</a></nav>
+    <nav class="menu" aria-label="Main"><div class="drop"><button type="button" class="drop-btn" aria-expanded="false">Rust Build Server<svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></button><div class="drop-menu"><a href="/rust-build"><b>Overview</b><span>Features and how to join</span></a><a href="/how-to-play"><b>How to play</b><span>Controls, keybinds, commands</span></a><a href="/rust-build-bases"><b>Bases</b><span>Player bases you can load</span></a></div></div><a href="/creators">Creators</a><a href="/rust-build-store">Supporter</a><a href="/rules">Rules</a><a href="/contact">Help</a><a class="only-m discord-link" href="#">Discord</a></nav>
     <button class="burger" type="button" aria-label="Menu" aria-expanded="false">☰</button>
     <div class="top-actions">
       <a class="btn line sm discord-link" href="#">Discord</a>
@@ -37,8 +37,8 @@
 <section class="hero"><div class="wrap">
   <div>
     <span class="status"><span class="dot"></span><span class="label">Rust Build Server</span></span>
-    <h1>Your plot is ready<span class="sub">Play. Build. Test. Get hooked.</span></h1>
-    <p class="lead">A Rust build server where you get your own plot the second you join. Build anything for free, test raids and turrets, and keep every base you make.</p>
+    <h1>Rustaholic<span class="sub">Play. Build. Test.</span></h1>
+    <p class="lead">A Rust build server. You get a plot as soon as you join, building costs nothing, and your base is still there next time you log in.</p>
     <div class="connect">
   <button class="ip copy-ip" type="button" aria-label="Copy the connect command"><code class="ip-text">client.connect</code><span>Copy</span></button>
   <a class="btn steam-link" href="#">Join through Steam</a>
@@ -70,44 +70,44 @@
 </div></section>
 
 <section class="block"><div class="wrap">
-  <div class="head-row"><h2>What you can do</h2><p>Everything is free, right away. No farming, no workbench, no waiting.</p></div>
-  <div class="spec"><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M6 20V9l6-5 6 5v11"/><path d="M10 20v-5h4v5"/></svg><div><h3>Your own plot</h3><p>Given to you the moment you join. Pick a cave, iceberg, lake or open field instead whenever you like.</p></div></div><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18h6v-6H4zM10 18h6v-6h-6zM10 12h6V6h-6z"/><path d="M19 6v12"/></svg><div><h3>Build fast</h3><p>Wall stacking, symmetry, auto doors and windows, copy and paste, and one-click upgrades.</p></div></div><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2 5 5-2-2 5 4 3-5 1 1 5-5-3-4 3 1-5-5-1 4-3-2-5 5 2z"/></svg><div><h3>Test raids</h3><p>Raid calculator, free raid kits, infinite ammo, and the cheapest path to your TC.</p></div></div><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11l3 3v13H5z"/><path d="M8 4v5h7V4M8 20v-6h8v6"/></svg><div><h3>Keep every base</h3><p>Your base saves when you leave and comes back when you join. Save versions, share them, load others.</p></div></div></div>
-  <p style="margin-top:26px"><a class="btn line" href="/rust-build">See every feature</a></p>
+  <div class="head-row"><h2>What's on the server</h2><p>No farming and no workbench. Join and start building.</p></div>
+  <div class="spec"><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M6 20V9l6-5 6 5v11"/><path d="M10 20v-5h4v5"/></svg><div><h3>Your own plot</h3><p>You get one when you join. You can swap it for a cave, iceberg, lake or open field from the menu.</p></div></div><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18h6v-6H4zM10 18h6v-6h-6zM10 12h6V6h-6z"/><path d="M19 6v12"/></svg><div><h3>Building tools</h3><p>Wall stacking, symmetry, auto doors and windows, copy and paste, and upgrading by looking at a wall.</p></div></div><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2 5 5-2-2 5 4 3-5 1 1 5-5-3-4 3 1-5-5-1 4-3-2-5 5 2z"/></svg><div><h3>Raid testing</h3><p>Raid calculator, free raid kits, unlimited ammo, and the cheapest way into your TC.</p></div></div><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11l3 3v13H5z"/><path d="M8 4v5h7V4M8 20v-6h8v6"/></svg><div><h3>Bases that stay</h3><p>Your base is saved when you log off. You can keep extra saves, share them, and load other people's.</p></div></div></div>
+  <p style="margin-top:26px"><a class="btn line" href="/rust-build">All features</a></p>
 </div></section>
 
 <section class="block shade"><div class="wrap">
-  <div class="head-row"><h2>Join in three steps</h2></div>
+  <div class="head-row"><h2>How to join</h2></div>
   <ol class="steps">
-    <li><h3>Copy the address</h3><p>Hit <b>Play now</b> at the top of any page. It copies the connect command for you.</p></li>
-    <li><h3>Paste it in Rust</h3><p>Open Rust, press <kbd>F1</kbd>, paste with <kbd>Ctrl</kbd> + <kbd>V</kbd> and press <kbd>Enter</kbd>.</p></li>
-    <li><h3>Start building</h3><p>You spawn on your own plot. Type <code>/menu</code> to open the build menu.</p></li>
+    <li><h3>Copy the IP</h3><p>Click <b>Play now</b> at the top of the page.</p></li>
+    <li><h3>Paste it in Rust</h3><p>Press <kbd>F1</kbd>, paste with <kbd>Ctrl</kbd> + <kbd>V</kbd>, then press <kbd>Enter</kbd>.</p></li>
+    <li><h3>Open the menu</h3><p>You'll spawn on your plot. Type <code>/menu</code> in chat to open the build menu.</p></li>
   </ol>
-  <p style="margin-top:24px"><a class="btn line" href="/how-to-play">New to build servers? Read how to play</a></p>
+  <p style="margin-top:24px"><a class="btn line" href="/how-to-play">Controls and commands</a></p>
 </div></section>
 
 <section class="block"><div class="wrap">
-  <div class="head-row"><h2>Bases from our players</h2><p>The most liked bases right now. Copy a code and load it on your own plot.</p></div>
+  <div class="head-row"><h2>Top bases</h2><p>The most liked bases on the server. Copy the code and type it in chat to load one on your plot.</p></div>
   <div class="gallery" id="top-bases"></div>
-  <p style="margin-top:26px"><a class="btn line" href="/rust-build-bases">Browse all bases</a></p>
+  <p style="margin-top:26px"><a class="btn line" href="/rust-build-bases">All bases</a></p>
 </div></section>
 
 <section class="block shade" data-hide-empty><div class="wrap">
-  <div class="head-row"><h2>Featured creators</h2><p>Creators who play and build with us. Go show them some love.</p></div>
+  <div class="head-row"><h2>Creators</h2><p>People who make videos and streams on the server.</p></div>
   <div class="creators" id="home-creators"></div>
 </div></section>
 
 <section class="block"><div class="wrap">
-  <div class="cta"><div><h2>Come hang out</h2><p>Update news, build contests, help, and people to build with.</p></div><a class="btn copper discord-link" href="#">Join the Discord</a></div>
-  <p class="soon">More servers and game modes are on the way. The Discord hears about them first.</p>
+  <div class="cta"><div><h2>Discord</h2><p>Updates, build contests, support, and people to build with.</p></div><a class="btn copper discord-link" href="#">Join the Discord</a></div>
+  <p class="soon">More servers are planned. They'll be announced in the Discord first.</p>
 </div></section>
 </main>
 <footer>
   <div class="wrap">
     <div class="foot">
-      <div><a class="logo" href="/"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="1" y="1" width="24" height="24" rx="2" fill="none" stroke="#c8743a" stroke-width="2"/><path d="M7 19V7h7a4 4 0 0 1 0 8H7m7 0 5 4" fill="none" stroke="#e8904f" stroke-width="2.4" stroke-linejoin="round"/></svg>Rustaholic</a><p>Community game servers. Play. Build. Test. Get hooked.</p></div>
+      <div><a class="logo" href="/"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="1" y="1" width="24" height="24" rx="2" fill="none" stroke="#c8743a" stroke-width="2"/><path d="M7 19V7h7a4 4 0 0 1 0 8H7m7 0 5 4" fill="none" stroke="#e8904f" stroke-width="2.4" stroke-linejoin="round"/></svg>Rustaholic</a><p>Rust servers run by players who build too much. Play. Build. Test.</p></div>
       <div><h4>Play</h4><a href="/rust-build">Rust Build Server</a><a href="/how-to-play">How to play</a><a href="/how-to-play#commands">Commands</a></div>
       <div><h4>Community</h4><a href="/rust-build-bases">Bases</a><a href="/creators">Creators</a><a class="discord-link" href="#">Discord</a></div>
-      <div><h4>Support us</h4><a href="/rust-build-store">Supporter</a><a href="/creators#get-featured">Get featured</a><a class="store-link" href="#">Store</a></div>
+      <div><h4>Support</h4><a href="/rust-build-store">Supporter</a><a href="/creators#get-featured">Creator spots</a><a class="store-link" href="#">Store</a></div>
       <div><h4>Help</h4><a href="/contact">Contact</a><a href="/rules">Rules</a><a href="/legal#terms">Terms</a><a href="/legal#refunds">Refunds</a><a href="/legal#privacy">Privacy</a></div>
     </div>
     <p class="legal-line">© <span class="year">2026</span> Rustaholic. Not affiliated with, endorsed by, or connected to Facepunch Studios.</p>
