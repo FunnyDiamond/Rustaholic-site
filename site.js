@@ -4,7 +4,8 @@ const SITE = {
   discord: "https://discord.gg/n89SnaBfVC",
   email: "support@playrustaholic.com",
   business: "contact@playrustaholic.com",
-  ip: "66.51.99.157:28010"
+  ip: "66.51.99.157:28010",
+  battlemetrics: "42620734" // the number at the end of the server's BattleMetrics link
 };
 
 const $ = (s, el = document) => el.querySelector(s);
@@ -52,12 +53,10 @@ function fill() {
 function status() {
   const els = $$(".status");
   if (!els.length) return;
-  const host = SITE.ip.split(":")[0];
-  fetch(`https://api.battlemetrics.com/servers?filter[game]=rust&filter[search]=${encodeURIComponent(host)}&page[size]=5`)
+  fetch(`https://api.battlemetrics.com/servers/${SITE.battlemetrics}`)
     .then(r => r.ok ? r.json() : Promise.reject())
     .then(data => {
-      const port = Number(SITE.ip.split(":")[1]);
-      const s = (data.data || []).find(x => x.attributes.port === port || x.attributes.portQuery === port) || (data.data || [])[0];
+      const s = data.data;
       if (!s) return;
       const a = s.attributes, online = a.status === "online";
       els.forEach(el => {
