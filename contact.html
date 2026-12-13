@@ -3,69 +3,60 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Contact | Rustaholic</title>
-<meta name="description" content="How to reach the Rustaholic team.">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/oswald@5/600.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/oswald@5/700.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/400.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/600.css">
-<link rel="stylesheet" href="style.css">
-<script src="site.js"></script>
-
+<title>Help | Rustaholic</title>
+<meta name="description" content="How to get help: Discord, in-game feedback, email support and business contact.">
+<meta property="og:title" content="Help | Rustaholic">
+<meta property="og:description" content="How to get help: Discord, in-game feedback, email support and business contact.">
+<meta property="og:image" content="https://playrustaholic.com/header.jpg">
+<meta property="og:url" content="https://playrustaholic.com/contact">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#c8743a">
+<link rel="icon" href="/logo-256.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/big-shoulders-display@5/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/big-shoulders-display@5/800.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/600.css">
+<link rel="stylesheet" href="/style.css">
+<script src="/site.js"></script>
 </head>
 <body>
-
-<header>
+<header class="top">
   <div class="wrap">
-    <a class="brand" href="index.html"><i></i>Rustaholic</a>
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="rust-build.html">Build Server</a>
-      <a href="rules.html">Rules</a>
-      <a class="active" href="contact.html">Contact</a>
-      <a class="discord-link" href="#">Discord</a>
-      <a class="btn small store-link" href="#">Store</a>
-    </nav>
+    <a class="logo" href="/" aria-label="Rustaholic home"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="1" y="1" width="24" height="24" rx="2" fill="none" stroke="#c8743a" stroke-width="2"/><path d="M7 19V7h7a4 4 0 0 1 0 8H7m7 0 5 4" fill="none" stroke="#e8904f" stroke-width="2.4" stroke-linejoin="round"/></svg>Rustaholic</a>
+    <nav class="menu" aria-label="Main"><a href="/rust-build">Build Server</a><a href="/how-to-play">How to Play</a><a href="/rust-build-bases">Bases</a><a href="/creators">Creators</a><a href="/rust-build-store">Supporter</a><a href="/rules">Rules</a><a href="/contact" aria-current="page">Help</a></nav>
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+    <div class="top-actions">
+      <a class="btn line sm discord-link" href="#">Discord</a>
+      <button class="btn copper sm copy-ip" type="button">Play now</button>
+    </div>
   </div>
 </header>
-
-<section class="hero page-hero">
-  <div class="wrap">
-    <span class="tag">We're here to help</span>
-    <h1>Contact <span>us</span></h1>
-    <p class="lead">Questions, problems with a purchase, ban appeals, ideas or business enquiries. Here's how to reach us.</p>
+<main>
+<section class="page-head"><div class="wrap"><p class="crumbs"><a href="/">Home</a> / Help</p><h1>Get help</h1><p class="lead">Questions, problems with a purchase, ban appeals, ideas or business. Here's the fastest way to reach us.</p></div></section>
+<section class="block"><div class="wrap">
+  <div class="contact">
+    <div><h3>Discord</h3><p>The fastest way to get help, report a player or ask the community. Open a ticket in the support channel.</p><a class="btn discord-link" href="#">Join the Discord</a></div>
+    <div><h3>Bugs and ideas</h3><p>In game, press <b>Feedback</b> in the menu or type <code>/feedback</code>. It goes straight to the team.</p><a class="btn line" href="/how-to-play#faq">Common questions</a></div>
+    <div><h3>Email support</h3><p>Purchases, refunds, account problems and appeals. We usually reply within 48 hours.</p><a class="btn line email-link" data-keep="1" href="#">Email support</a></div>
+    <div><h3>Business</h3><p>Partnerships and creators who want to feature the server.</p><a class="btn line biz-link" data-keep="1" href="#">Email us</a></div>
   </div>
-</section>
-
-<section style="padding-top:50px">
-  <div class="wrap doc">
-    <div class="contact-grid">
-      <div class="feature"><h3>Email support</h3><p><a class="email-link" href="#">support@playrustaholic.com</a></p><p style="color:var(--dim);font-size:14px">Purchases, refunds, account problems and appeals. We usually reply within 48 hours.</p></div>
-      <div class="feature"><h3>Discord</h3><p><a class="discord-link" href="#">Join our Discord</a></p><p style="color:var(--dim);font-size:14px">The fastest way to get help, report players or chat with the community.</p></div>
-      <div class="feature"><h3>Ideas &amp; bugs</h3><p>Type <b>/feedback your message</b> in game.</p><p style="color:var(--dim);font-size:14px">It goes straight to the team. We read all of it.</p></div>
-      <div class="feature"><h3>Business &amp; creators</h3><p><a href="mailto:contact@playrustaholic.com">contact@playrustaholic.com</a></p><p style="color:var(--dim);font-size:14px">Partnerships and content creators who want to feature the server.</p></div>
-    </div>
-
-    <h2>When you email us</h2>
-    <p>Include your <b>Steam name</b>, <b>Steam ID</b> (the long number from your Steam profile link), which server, and what happened. For purchases, include your <b>Tebex transaction ID</b> from the receipt email. It lets us help you much faster.</p>
-  </div>
-</section>
-
+  <div class="note" style="margin-top:30px"><b>When you contact us</b>, include your Steam name, your Steam ID (the long number in your Steam profile link) and what happened. For purchases, add your Tebex transaction ID from the receipt email.</div>
+</div></section>
+</main>
 <footer>
   <div class="wrap">
-    <div>© <span class="year"></span> Rustaholic. Not affiliated with, endorsed by, or connected to Facepunch Studios.</div>
-    <div class="links">
-      <a href="rules.html">Rules</a>
-      <a href="contact.html">Contact</a>
-      <a href="legal.html#terms">Terms</a>
-      <a href="legal.html#refunds">Refunds</a>
-      <a href="legal.html#privacy">Privacy</a>
-      <a class="email-link" href="#">support@playrustaholic.com</a>
+    <div class="foot">
+      <div><a class="logo" href="/"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="1" y="1" width="24" height="24" rx="2" fill="none" stroke="#c8743a" stroke-width="2"/><path d="M7 19V7h7a4 4 0 0 1 0 8H7m7 0 5 4" fill="none" stroke="#e8904f" stroke-width="2.4" stroke-linejoin="round"/></svg>Rustaholic</a><p>Community game servers. Play. Build. Test. Get hooked.</p></div>
+      <div><h4>Play</h4><a href="/rust-build">Rust Build Server</a><a href="/how-to-play">How to play</a><a href="/how-to-play#commands">Commands</a></div>
+      <div><h4>Community</h4><a href="/rust-build-bases">Bases</a><a href="/creators">Creators</a><a class="discord-link" href="#">Discord</a></div>
+      <div><h4>Support us</h4><a href="/rust-build-store">Supporter</a><a href="/creators#get-featured">Get featured</a><a class="store-link" href="#">Store</a></div>
+      <div><h4>Help</h4><a href="/contact">Contact</a><a href="/rules">Rules</a><a href="/legal#terms">Terms</a><a href="/legal#refunds">Refunds</a><a href="/legal#privacy">Privacy</a></div>
     </div>
+    <p class="legal-line">© <span class="year">2026</span> Rustaholic. Not affiliated with, endorsed by, or connected to Facepunch Studios.</p>
   </div>
 </footer>
-
-<div class="toast" id="toast">Copied</div>
+<div class="toast" id="toast" role="status" aria-live="polite">Copied</div>
 
 </body>
 </html>

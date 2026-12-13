@@ -4,99 +4,84 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rust Build Server | Rustaholic</title>
-<meta name="description" content="Free creative Rust building with your own plot, unlimited resources, base saving and raid testing.">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/oswald@5/600.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/oswald@5/700.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/400.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/600.css">
-<link rel="stylesheet" href="style.css">
-<script src="site.js"></script>
-
+<meta name="description" content="Every feature on the Rustaholic build server: plots, fast building tools, raid testing, saved bases.">
+<meta property="og:title" content="Rust Build Server | Rustaholic">
+<meta property="og:description" content="Every feature on the Rustaholic build server: plots, fast building tools, raid testing, saved bases.">
+<meta property="og:image" content="https://playrustaholic.com/header.jpg">
+<meta property="og:url" content="https://playrustaholic.com/rust-build">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#c8743a">
+<link rel="icon" href="/logo-256.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/big-shoulders-display@5/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/big-shoulders-display@5/800.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/600.css">
+<link rel="stylesheet" href="/style.css">
+<script src="/site.js"></script>
 </head>
 <body>
-
-<header>
+<header class="top">
   <div class="wrap">
-    <a class="brand" href="index.html"><i></i>Rustaholic</a>
-    <nav>
-      <a href="index.html">Home</a>
-      <a class="active" href="rust-build.html">Build Server</a>
-      <a href="rules.html">Rules</a>
-      <a href="contact.html">Contact</a>
-      <a class="discord-link" href="#">Discord</a>
-      <a class="btn small store-link" href="#">Store</a>
-    </nav>
+    <a class="logo" href="/" aria-label="Rustaholic home"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="1" y="1" width="24" height="24" rx="2" fill="none" stroke="#c8743a" stroke-width="2"/><path d="M7 19V7h7a4 4 0 0 1 0 8H7m7 0 5 4" fill="none" stroke="#e8904f" stroke-width="2.4" stroke-linejoin="round"/></svg>Rustaholic</a>
+    <nav class="menu" aria-label="Main"><a href="/rust-build" aria-current="page">Build Server</a><a href="/how-to-play">How to Play</a><a href="/rust-build-bases">Bases</a><a href="/creators">Creators</a><a href="/rust-build-store">Supporter</a><a href="/rules">Rules</a><a href="/contact">Help</a></nav>
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+    <div class="top-actions">
+      <a class="btn line sm discord-link" href="#">Discord</a>
+      <button class="btn copper sm copy-ip" type="button">Play now</button>
+    </div>
   </div>
 </header>
-
-<section class="hero page-hero">
-  <div class="wrap">
-    <span class="tag">Rust · Creative · Online now</span>
-    <h1>Rust <span>Build Server</span></h1>
-    <p class="lead">Get your own plot the moment you join. Build anything with no resources needed, save and share your bases, and test raids, turrets and farms before you take them to a real wipe.</p>
-    <div class="connect">
-      <div class="ip"><code data-ip="rustbuild">client.connect 66.51.99.157:28010</code><button onclick="copyIp('rustbuild')">Copy</button></div>
-      <a class="btn" data-steam="rustbuild" href="#">Join on Steam</a>
-    </div>
-    <p class="hint">In Rust, press F1, paste the command and hit Enter. Or search "Rustaholic" in the server browser.</p>
-  </div>
-</section>
-
-<div class="subtabs">
-  <div class="wrap">
-      <a class="active" href="rust-build.html">Overview</a>
-      <a href="rust-build-bases.html">Community Bases</a>
-      <a href="rust-build-store.html">Supporter</a>
-      <a href="rules.html#rust-build">Server Rules</a>
-  </div>
+<main>
+<section class="page-head"><div class="wrap"><p class="crumbs"><a href="/">Home</a> / Build Server</p><h1>Rust Build Server</h1><p class="lead">Your own plot, every building tool, raid testing and saved bases. All free.</p></div></section>
+<section class="block"><div class="wrap">
+  <div class="server">
+    <div class="art" role="img" aria-label="Rustaholic banner"></div>
+    <div class="info">
+      <span class="status"><span class="dot"></span><span class="label">Rust Build Server</span></span>
+      <h2 style="margin:0">Jump in</h2>
+      <ul><li>Creative building, nothing costs resources</li><li>Your plot the second you join</li><li>Bases save when you leave</li><li>North America server</li></ul>
+      <div class="connect">
+  <button class="ip copy-ip" type="button" aria-label="Copy the connect command"><code class="ip-text">client.connect</code><span>Copy</span></button>
+  <a class="btn steam-link" href="#">Join through Steam</a>
 </div>
-
-<section id="features">
-  <div class="wrap">
-    <div class="head">
-      <h2>Features</h2>
-      <p>Everything you need to design, test and show off a base. All free.</p>
-    </div>
-    <div class="features">
-      <div class="feature"><h3>Your own plot</h3><p>A private plot on join. Your base is saved when you leave and comes back when you return.</p></div>
-      <div class="feature"><h3>Save &amp; share bases</h3><p>Short base codes, stages, pictures, likes, previews, and a community base browser.</p></div>
-      <div class="feature"><h3>Symmetry</h3><p>Build once and mirror it across your base, with a live preview of the shape.</p></div>
-      <div class="feature"><h3>Raid testing</h3><p>Raid calculator, raid cost, cheapest path to TC, free raid kits and MLRS strikes.</p></div>
-      <div class="feature"><h3>Turrets &amp; TC range</h3><p>See turret angles and blind spots, and a live wall showing exactly where your TC reaches.</p></div>
-      <div class="feature"><h3>Fly, god &amp; free items</h3><p>Noclip, god mode, instant crafting, no workbench, quick item spawning, map-marker teleport.</p></div>
-      <div class="feature"><h3>Your weather</h3><p>Set your own time, weather, clouds and sky. Only you see it.</p></div>
-      <div class="feature"><h3>Vehicles</h3><p>Spawn minis, cars, boats, subs and more right on your plot.</p></div>
+<p class="hint">Copy, open Rust, press <kbd>F1</kbd>, paste and press <kbd>Enter</kbd>. Or search <b>Rustaholic</b> in the server browser.</p>
     </div>
   </div>
-</section>
+</div></section>
 
-<section class="alt">
-  <div class="wrap">
-    <div class="head"><h2>Getting started</h2></div>
-    <div class="rules">
-      <div class="rule"><p>Join with the connect command above. You get your own plot automatically.</p></div>
-      <div class="rule"><p>Hold a hammer and click the middle mouse button, or type <b>/menu</b>, to open the build menu.</p></div>
-      <div class="rule"><p>Build anything. Save it from the Bases tab to keep it or share it with a code.</p></div>
-      <div class="rule"><p>Load any base with <b>/load CODE</b>. Browse the best ones under Community Bases.</p></div>
-    </div>
-  </div>
-</section>
+<section class="block shade"><div class="wrap">
+  <div class="head-row"><h2>Building</h2><p>The tools that turn an hour of building into ten minutes.</p></div>
+  <div class="spec"><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18h6v-6H4zM10 18h6v-6h-6zM10 12h6V6h-6z"/><path d="M19 6v12"/></svg><div><h3>Wall stack</h3><p>Place one wall and get a whole stack upward. Pick the height.</p></div></div><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18"/><path d="M4 7l5 5-5 5zM20 7l-5 5 5 5z"/></svg><div><h3>Symmetry</h3><p>Build one side and the other sides copy it as you go, around any center.</p></div></div><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M6 20V9l6-5 6 5v11"/><path d="M10 20v-5h4v5"/></svg><div><h3>Auto doors and windows</h3><p>Fills every doorway and window frame for you, in the style you pick.</p></div></div><div><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="1"/><path d="M4 16V4h12"/></svg><div><h3>Copy, paste and move</h3><p>Copy any part of your base and paste it elsewhere. Slide or turn the whole base.</p></div></div><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8l8-4 8 4v8l-8 4-8-4z"/><path d="M4 8l8 4 8-4M12 12v8"/></svg><div><h3>Every item, free</h3><p>Doors, boxes, turrets, electric and industrial, one click from the menu.</p></div></div><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11l3 3v13H5z"/><path d="M8 4v5h7V4M8 20v-6h8v6"/></svg><div><h3>Undo and repair</h3><p>Undo what you just placed, repair everything, upgrade by looking and pressing E.</p></div></div></div>
+</div></section>
 
+<section class="block"><div class="wrap">
+  <div class="head-row"><h2>Testing</h2><p>Find the weak spots before a real wipe does.</p></div>
+  <div class="spec"><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2 5 5-2-2 5 4 3-5 1 1 5-5-3-4 3 1-5-5-1 4-3-2-5 5 2z"/></svg><div><h3>Raid tools</h3><p>Raid calculator, raid cost of your base, the cheapest path to your TC, and free raid kits.</p></div></div><div><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg><div><h3>Turrets and TC range</h3><p>See what each turret can see and exactly where your tool cupboard reaches, live.</p></div></div><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L5 14h6l-1 8 8-12h-6z"/></svg><div><h3>Electric and farms</h3><p>Batteries, solar, logic gates, sprinklers and planters, ready to wire up.</p></div></div><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8l8-4 8 4v8l-8 4-8-4z"/><path d="M4 8l8 4 8-4M12 12v8"/></svg><div><h3>Infinite ammo</h3><p>Guns, launchers and explosives never run out, and nothing breaks. Turn either off anytime.</p></div></div></div>
+</div></section>
+
+<section class="block shade"><div class="wrap">
+  <div class="head-row"><h2>Your plot and your bases</h2></div>
+  <div class="spec"><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M6 20V9l6-5 6 5v11"/><path d="M10 20v-5h4v5"/></svg><div><h3>Pick your spot</h3><p>Caves, icebergs, ice lakes, rocks, open fields and the harbor. Choose the exact one you want.</p></div></div><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11l3 3v13H5z"/><path d="M8 4v5h7V4M8 20v-6h8v6"/></svg><div><h3>Saved for you</h3><p>Leave and your base is saved. Come back and it's rebuilt, exactly how you left it.</p></div></div><div><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="1"/><path d="M4 16V4h12"/></svg><div><h3>Share and like</h3><p>Save bases with photos and stages, share a code, like other builds, and load them to learn.</p></div></div><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 13c4 0 6-6 9-6s5 6 9 6"/><path d="M8 17h8"/></svg><div><h3>Fly and teleport</h3><p>Noclip, god mode, and teleport anywhere by dropping a map marker.</p></div></div><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18h10a4 4 0 0 0 0-8 6 6 0 0 0-11 2 3 3 0 0 0 1 6z"/></svg><div><h3>Your own sky</h3><p>Set your own time, weather and clouds. Only you see it.</p></div></div><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15l2-6h12l2 6v3H4z"/><circle cx="8" cy="18" r="1.6"/><circle cx="16" cy="18" r="1.6"/></svg><div><h3>Vehicles</h3><p>Spawn minis, cars, boats and more right on your plot.</p></div></div></div>
+</div></section>
+
+<section class="block"><div class="wrap">
+  <div class="cta"><div><h2>Never played on a build server?</h2><p>The guide covers the controls, keybinds and commands in five minutes.</p></div><a class="btn" href="/how-to-play">Read how to play</a></div>
+</div></section>
+</main>
 <footer>
   <div class="wrap">
-    <div>© <span class="year"></span> Rustaholic. Not affiliated with, endorsed by, or connected to Facepunch Studios.</div>
-    <div class="links">
-      <a href="rules.html">Rules</a>
-      <a href="contact.html">Contact</a>
-      <a href="legal.html#terms">Terms</a>
-      <a href="legal.html#refunds">Refunds</a>
-      <a href="legal.html#privacy">Privacy</a>
-      <a class="email-link" href="#">support@playrustaholic.com</a>
+    <div class="foot">
+      <div><a class="logo" href="/"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="1" y="1" width="24" height="24" rx="2" fill="none" stroke="#c8743a" stroke-width="2"/><path d="M7 19V7h7a4 4 0 0 1 0 8H7m7 0 5 4" fill="none" stroke="#e8904f" stroke-width="2.4" stroke-linejoin="round"/></svg>Rustaholic</a><p>Community game servers. Play. Build. Test. Get hooked.</p></div>
+      <div><h4>Play</h4><a href="/rust-build">Rust Build Server</a><a href="/how-to-play">How to play</a><a href="/how-to-play#commands">Commands</a></div>
+      <div><h4>Community</h4><a href="/rust-build-bases">Bases</a><a href="/creators">Creators</a><a class="discord-link" href="#">Discord</a></div>
+      <div><h4>Support us</h4><a href="/rust-build-store">Supporter</a><a href="/creators#get-featured">Get featured</a><a class="store-link" href="#">Store</a></div>
+      <div><h4>Help</h4><a href="/contact">Contact</a><a href="/rules">Rules</a><a href="/legal#terms">Terms</a><a href="/legal#refunds">Refunds</a><a href="/legal#privacy">Privacy</a></div>
     </div>
+    <p class="legal-line">© <span class="year">2026</span> Rustaholic. Not affiliated with, endorsed by, or connected to Facepunch Studios.</p>
   </div>
 </footer>
-
-<div class="toast" id="toast">Copied</div>
+<div class="toast" id="toast" role="status" aria-live="polite">Copied</div>
 
 </body>
 </html>

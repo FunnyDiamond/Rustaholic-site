@@ -4,50 +4,40 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rules | Rustaholic</title>
-<meta name="description" content="Rules for every Rustaholic server.">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/oswald@5/600.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/oswald@5/700.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/400.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/600.css">
-<link rel="stylesheet" href="style.css">
-<script src="site.js"></script>
-
+<meta name="description" content="Rustaholic server rules, how we enforce them and how to appeal.">
+<meta property="og:title" content="Rules | Rustaholic">
+<meta property="og:description" content="Rustaholic server rules, how we enforce them and how to appeal.">
+<meta property="og:image" content="https://playrustaholic.com/header.jpg">
+<meta property="og:url" content="https://playrustaholic.com/rules">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#c8743a">
+<link rel="icon" href="/logo-256.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/big-shoulders-display@5/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/big-shoulders-display@5/800.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/600.css">
+<link rel="stylesheet" href="/style.css">
+<script src="/site.js"></script>
 </head>
 <body>
-
-<header>
+<header class="top">
   <div class="wrap">
-    <a class="brand" href="index.html"><i></i>Rustaholic</a>
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="rust-build.html">Build Server</a>
-      <a class="active" href="rules.html">Rules</a>
-      <a href="contact.html">Contact</a>
-      <a class="discord-link" href="#">Discord</a>
-      <a class="btn small store-link" href="#">Store</a>
-    </nav>
+    <a class="logo" href="/" aria-label="Rustaholic home"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="1" y="1" width="24" height="24" rx="2" fill="none" stroke="#c8743a" stroke-width="2"/><path d="M7 19V7h7a4 4 0 0 1 0 8H7m7 0 5 4" fill="none" stroke="#e8904f" stroke-width="2.4" stroke-linejoin="round"/></svg>Rustaholic</a>
+    <nav class="menu" aria-label="Main"><a href="/rust-build">Build Server</a><a href="/how-to-play">How to Play</a><a href="/rust-build-bases">Bases</a><a href="/creators">Creators</a><a href="/rust-build-store">Supporter</a><a href="/rules" aria-current="page">Rules</a><a href="/contact">Help</a></nav>
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+    <div class="top-actions">
+      <a class="btn line sm discord-link" href="#">Discord</a>
+      <button class="btn copper sm copy-ip" type="button">Play now</button>
+    </div>
   </div>
 </header>
-
-<section class="hero page-hero">
-  <div class="wrap">
-    <span class="tag">Keep it fun for everyone</span>
-    <h1>Server <span>Rules</span></h1>
-    <p class="lead">Simple rules. Be decent and let people play. Breaking them can get you warned, muted, kicked or banned.</p>
-  </div>
-</section>
-
-<section style="padding-top:50px">
-  <div class="wrap doc">
-    <div class="toc">
-      <a href="#everyone">All servers</a>
-      <a href="#rust-build">Rust Build Server</a>
-      <a href="#enforcement">How we enforce them</a>
-      <a href="#appeals">Appeals</a>
-    </div>
-
-    <h2 id="everyone">All servers</h2>
-    <ol>
+<main>
+<section class="page-head"><div class="wrap"><p class="crumbs"><a href="/">Home</a> / Rules</p><h1>Server rules</h1><p class="lead">Be decent and let people play. Breaking these can get you warned, muted, kicked or banned.</p></div></section>
+<div class="wrap doc">
+  <nav class="toc" aria-label="On this page"><a href="#everyone">All servers</a><a href="#rust-build">Build server</a><a href="#enforcement">Enforcement</a><a href="#appeals">Appeals</a></nav>
+  <article>
+    <section id="everyone"><h2>All servers</h2><ol>
       <li><b>No cheating.</b> No hacks, scripts, macros, exploits or abusing bugs. Found a bug? Report it with /feedback.</li>
       <li><b>No hate.</b> No racism, sexism, homophobia, slurs or hate speech of any kind.</li>
       <li><b>No harassment.</b> Don't threaten, target, stalk or keep bothering other players.</li>
@@ -57,42 +47,36 @@
       <li><b>No ban evasion.</b> Joining on another account while banned gets every account banned.</li>
       <li><b>English in global chat</b>, so admins can moderate it. Team chat can be any language.</li>
       <li><b>Admins have the final say.</b> If something isn't listed here but ruins it for others, it's still not allowed.</li>
-    </ol>
-
-    <h2 id="rust-build">Rust Build Server</h2>
-    <ol>
+    </ol></section>
+    <section id="rust-build"><h2>Build server</h2><ol>
       <li><b>Your plot is yours.</b> Don't build on, block, or mess with other players' plots.</li>
       <li><b>No lag machines.</b> Don't build things meant to slow the server down (huge electrical loops, mass item spawning, entity spam).</li>
-      <li><b>Spawned items stay on the server.</b> Don't use spawning to fill the map with junk.</li>
+      <li><b>Spawned items stay on your plot.</b> Don't use spawning to fill the map with junk.</li>
       <li><b>Shared bases need permission.</b> Only make a base public if you built it or the builder said yes.</li>
       <li><b>Base names and pictures must be clean.</b> Offensive ones are removed from the base browser and website.</li>
       <li><b>Raid testing on your own plot only.</b> Don't use raid tools on other players' builds.</li>
-    </ol>
-
-    <h2 id="enforcement">How we enforce them</h2>
-    <p>Most problems get a warning first. Serious or repeated problems can go straight to a mute, kick, temporary ban or permanent ban. Cheating, hate speech and ban evasion are usually permanent bans with no warning.</p>
-    <p>Buying a supporter package doesn't change any of this. Rules apply to everyone the same way.</p>
-
-    <h2 id="appeals">Appeals</h2>
-    <p>Think a ban or mute was a mistake? Email <a class="email-link" href="#">support@playrustaholic.com</a> or open a ticket in our <a class="discord-link" href="#">Discord</a> with your Steam name, Steam ID and what happened. Be honest. We read every appeal.</p>
-  </div>
-</section>
-
+    </ol></section>
+    <section id="enforcement"><h2>Enforcement</h2>
+      <p>Most problems get a warning first. Serious or repeated problems can go straight to a mute, kick, temporary ban or permanent ban. Cheating, hate speech and ban evasion are usually permanent bans with no warning.</p>
+      <p>Supporters follow the same rules as everyone else.</p></section>
+    <section id="appeals"><h2>Appeals</h2>
+      <p>Think a ban or mute was a mistake? Email <a class="email-link" href="#">support@playrustaholic.com</a> or open a ticket in our <a class="discord-link" href="#">Discord</a> with your Steam name, Steam ID and what happened. We read every appeal.</p></section>
+  </article>
+</div>
+</main>
 <footer>
   <div class="wrap">
-    <div>© <span class="year"></span> Rustaholic. Not affiliated with, endorsed by, or connected to Facepunch Studios.</div>
-    <div class="links">
-      <a href="rules.html">Rules</a>
-      <a href="contact.html">Contact</a>
-      <a href="legal.html#terms">Terms</a>
-      <a href="legal.html#refunds">Refunds</a>
-      <a href="legal.html#privacy">Privacy</a>
-      <a class="email-link" href="#">support@playrustaholic.com</a>
+    <div class="foot">
+      <div><a class="logo" href="/"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="1" y="1" width="24" height="24" rx="2" fill="none" stroke="#c8743a" stroke-width="2"/><path d="M7 19V7h7a4 4 0 0 1 0 8H7m7 0 5 4" fill="none" stroke="#e8904f" stroke-width="2.4" stroke-linejoin="round"/></svg>Rustaholic</a><p>Community game servers. Play. Build. Test. Get hooked.</p></div>
+      <div><h4>Play</h4><a href="/rust-build">Rust Build Server</a><a href="/how-to-play">How to play</a><a href="/how-to-play#commands">Commands</a></div>
+      <div><h4>Community</h4><a href="/rust-build-bases">Bases</a><a href="/creators">Creators</a><a class="discord-link" href="#">Discord</a></div>
+      <div><h4>Support us</h4><a href="/rust-build-store">Supporter</a><a href="/creators#get-featured">Get featured</a><a class="store-link" href="#">Store</a></div>
+      <div><h4>Help</h4><a href="/contact">Contact</a><a href="/rules">Rules</a><a href="/legal#terms">Terms</a><a href="/legal#refunds">Refunds</a><a href="/legal#privacy">Privacy</a></div>
     </div>
+    <p class="legal-line">© <span class="year">2026</span> Rustaholic. Not affiliated with, endorsed by, or connected to Facepunch Studios.</p>
   </div>
 </footer>
-
-<div class="toast" id="toast">Copied</div>
+<div class="toast" id="toast" role="status" aria-live="polite">Copied</div>
 
 </body>
 </html>

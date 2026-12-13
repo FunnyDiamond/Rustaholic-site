@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Play | Rustaholic</title>
+<meta name="description" content="How to join, controls, keybinds, building fast and every command on the Rustaholic build server.">
+<meta property="og:title" content="How to Play | Rustaholic">
+<meta property="og:description" content="How to join, controls, keybinds, building fast and every command on the Rustaholic build server.">
+<meta property="og:image" content="https://playrustaholic.com/header.jpg">
+<meta property="og:url" content="https://playrustaholic.com/how-to-play">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#c8743a">
+<link rel="icon" href="/logo-256.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/big-shoulders-display@5/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/big-shoulders-display@5/800.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/barlow@5/600.css">
+<link rel="stylesheet" href="/style.css">
+<script src="/site.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="Rustaholic home"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="1" y="1" width="24" height="24" rx="2" fill="none" stroke="#c8743a" stroke-width="2"/><path d="M7 19V7h7a4 4 0 0 1 0 8H7m7 0 5 4" fill="none" stroke="#e8904f" stroke-width="2.4" stroke-linejoin="round"/></svg>Rustaholic</a>
+    <nav class="menu" aria-label="Main"><a href="/rust-build">Build Server</a><a href="/how-to-play" aria-current="page">How to Play</a><a href="/rust-build-bases">Bases</a><a href="/creators">Creators</a><a href="/rust-build-store">Supporter</a><a href="/rules">Rules</a><a href="/contact">Help</a></nav>
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+    <div class="top-actions">
+      <a class="btn line sm discord-link" href="#">Discord</a>
+      <button class="btn copper sm copy-ip" type="button">Play now</button>
+    </div>
+  </div>
+</header>
+<main>
+<section class="page-head"><div class="wrap"><p class="crumbs"><a href="/">Home</a> / How to Play</p><h1>How to play</h1><p class="lead">Everything you need in five minutes: joining, controls, keybinds, building fast and every command.</p></div></section>
+<div class="wrap doc">
+  <nav class="toc" aria-label="On this page">
+    <a href="#join">Joining</a><a href="#controls">Controls</a><a href="#keybinds">Keybinds</a><a href="#build-fast">Build fast</a><a href="#plots">Plots and bases</a><a href="#commands">Commands</a><a href="#faq">Questions</a>
+  </nav>
+  <article>
+    <section id="join"><h2>Joining</h2>
+      <ol class="steps v">
+        <li><div><h3>Copy the connect command</h3><div class="paste"><code>client.connect 66.51.99.157:28010</code><button type="button" data-copy="client.connect 66.51.99.157:28010">Copy</button></div></div></li>
+        <li><div><h3>Paste it in Rust</h3><p>Open Rust, press <kbd>F1</kbd> to open the console, click the box at the bottom, press <kbd>Ctrl</kbd> + <kbd>V</kbd>, then <kbd>Enter</kbd>.</p></div></li>
+        <li><div><h3>You're on your plot</h3><p>A welcome window shows the basics. Close it and start building.</p></div></li>
+      </ol>
+    </section>
+
+    <section id="controls"><h2>Controls</h2>
+      <p>These work right away. Nothing to set up.</p>
+      <table class="keys">
+        <tr><td><code>/menu</code> or middle mouse</td><td>Open the build menu</td></tr>
+        <tr><td>Building plan + <kbd>E</kbd></td><td>Next building grade (<kbd>Ctrl</kbd> + <kbd>E</kbd> goes back)</td></tr>
+        <tr><td>Hammer + <kbd>E</kbd></td><td>Upgrade what you look at (<kbd>Ctrl</kbd> + <kbd>E</kbd> downgrades)</td></tr>
+        <tr><td>Hammer + <kbd>R</kbd></td><td>Delete what you look at</td></tr>
+      </table>
+    </section>
+
+    <section id="keybinds"><h2>Keybinds</h2>
+      <p>A bind puts a command on a key. You set them once and they stay, even on other servers.</p>
+      <h3>How to bind a key</h3>
+      <ol class="steps v">
+        <li><div><p>Copy one of the lines below with its <b>Copy</b> button. In game, <code>/keys</code> shows the same lines.</p></div></li>
+        <li><div><p>In Rust, press <kbd>F1</kbd> to open the console.</p></div></li>
+        <li><div><p>Click the box at the bottom, press <kbd>Ctrl</kbd> + <kbd>V</kbd>, then <kbd>Enter</kbd>.</p></div></li>
+        <li><div><p>Close F1 and try the key.</p></div></li>
+      </ol>
+      <h3>Our binds</h3>
+      <p><kbd>B</kbd> opens the menu</p><div class="paste"><code>bind b buildmenu.toggle</code><button type="button" data-copy="bind b buildmenu.toggle">Copy</button></div>
+      <p><kbd>F</kbd> flies (noclip)</p><div class="paste"><code>bind f noclip</code><button type="button" data-copy="bind f noclip">Copy</button></div>
+      <p><kbd>X</kbd> next grade, <kbd>Ctrl</kbd> + <kbd>X</kbd> previous grade</p><div class="paste"><code>bind x &quot;swapseats;chat.say /gradestep&quot;</code><button type="button" data-copy="bind x &quot;swapseats;chat.say /gradestep&quot;">Copy</button></div>
+      <p><kbd>Z</kbd> undoes what you just placed</p><div class="paste"><code>bind z buildtools.undo</code><button type="button" data-copy="bind z buildtools.undo">Copy</button></div>
+      <h3>Undo a bind</h3>
+      <p>Paste this in F1 to clear a key. Swap <b>f</b> for any other key.</p><div class="paste"><code>bind f &quot;&quot;</code><button type="button" data-copy="bind f &quot;&quot;">Copy</button></div>
+    </section>
+
+    <section id="build-fast"><h2>Build fast</h2>
+      <h3>Wall stack</h3><p>Turn it on in the Wall Stack panel and pick a height. Every wall you place becomes a full stack.</p>
+      <h3>Symmetry</h3><p>Pick 2, 4 or more sides in the Symmetry panel and build one side. The red ball marks the center it copies around.</p>
+      <h3>Auto doors and windows</h3><p>Fills every doorway and window in your base at once, in the style you choose.</p>
+      <h3>Copy and paste</h3><p>Stand at one corner and type <code>/c1</code>, at the other and type <code>/c2</code>, then <code>/cc</code> to copy. Stand where you want it and type <code>/pp</code>. <code>/rot</code> turns it, <code>/undo</code> takes it back, <code>/ccoff</code> stops.</p>
+      <h3>Move base</h3><p>In the menu's left bar, <b>Move base</b> slides or turns your whole base on your plot.</p>
+    </section>
+
+    <section id="plots"><h2>Plots and bases</h2>
+      <h3>Picking a plot</h3><p>The menu's <b>Plots</b> tab lists every plot by type. <b>See</b> takes you there for a look, <b>Move here</b> moves you and your base over.</p>
+      <h3>Saving</h3><p>Your base saves when you leave. To keep versions, open the <b>Bases</b> tab, take a photo, name it and save.</p>
+      <h3>Sharing</h3><p>Make a save public and it gets a short code. Other players load it with <code>/load code</code>. The most liked ones show up on <a href="/rust-build-bases">this website</a>.</p>
+    </section>
+
+    <section id="commands"><h2>Commands</h2>
+      <p>Type them in game chat. The menu's <b>Commands</b> tab has the full list.</p>
+      <table class="keys">
+        <tr><td><code>/menu</code></td><td>Open the build menu</td></tr>
+        <tr><td><code>/keys</code></td><td>Set up keybinds</td></tr>
+        <tr><td><code>/plot</code></td><td>Your plot and plot options</td></tr>
+        <tr><td><code>/undo</code></td><td>Undo what you placed</td></tr>
+        <tr><td><code>/c1</code> <code>/c2</code> <code>/cc</code> <code>/pp</code></td><td>Copy an area and paste it</td></tr>
+        <tr><td><code>/load code</code></td><td>Load a shared base on your plot</td></tr>
+        <tr><td><code>/feedback</code></td><td>Send us a bug or idea</td></tr>
+        <tr><td><code>/tips</code></td><td>Turn chat tips on or off</td></tr>
+        <tr><td><code>/welcome</code></td><td>Open the welcome window again</td></tr>
+        <tr><td><code>/rules</code> <code>/discord</code> <code>/store</code></td><td>Rules and links</td></tr>
+      </table>
+    </section>
+
+    <section id="faq" class="faq"><h2>Questions</h2>
+      <details><summary>Does anything cost resources?</summary><p>No. Building, upgrading, items, electric and raid kits are all free.</p></details>
+      <details><summary>Will I lose my base when I log off?</summary><p>No. It's saved when you leave and rebuilt on your plot when you come back. Save extra versions in the Bases tab to be safe.</p></details>
+      <details><summary>Middle mouse doesn't open the menu</summary><p>Some setups don't send middle mouse to the server. Type <code>/menu</code>, or bind <kbd>B</kbd> with the line in <a href="#keybinds">Keybinds</a>.</p></details>
+      <details><summary>Can I build with friends?</summary><p>Yes. Team up in game and you can build on each other's plots.</p></details>
+      <details><summary>Can I raid other people?</summary><p>No. Raid tools are for testing on your own plot. Other plots are protected.</p></details>
+      <details><summary>Something's broken</summary><p>Press <b>Feedback</b> in the menu or type <code>/feedback</code>. It goes straight to us. For account or purchase problems, see <a href="/contact">Help</a>.</p></details>
+    </section>
+  </article>
+</div>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div><a class="logo" href="/"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="1" y="1" width="24" height="24" rx="2" fill="none" stroke="#c8743a" stroke-width="2"/><path d="M7 19V7h7a4 4 0 0 1 0 8H7m7 0 5 4" fill="none" stroke="#e8904f" stroke-width="2.4" stroke-linejoin="round"/></svg>Rustaholic</a><p>Community game servers. Play. Build. Test. Get hooked.</p></div>
+      <div><h4>Play</h4><a href="/rust-build">Rust Build Server</a><a href="/how-to-play">How to play</a><a href="/how-to-play#commands">Commands</a></div>
+      <div><h4>Community</h4><a href="/rust-build-bases">Bases</a><a href="/creators">Creators</a><a class="discord-link" href="#">Discord</a></div>
+      <div><h4>Support us</h4><a href="/rust-build-store">Supporter</a><a href="/creators#get-featured">Get featured</a><a class="store-link" href="#">Store</a></div>
+      <div><h4>Help</h4><a href="/contact">Contact</a><a href="/rules">Rules</a><a href="/legal#terms">Terms</a><a href="/legal#refunds">Refunds</a><a href="/legal#privacy">Privacy</a></div>
+    </div>
+    <p class="legal-line">© <span class="year">2026</span> Rustaholic. Not affiliated with, endorsed by, or connected to Facepunch Studios.</p>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite">Copied</div>
+
+</body>
+</html>
