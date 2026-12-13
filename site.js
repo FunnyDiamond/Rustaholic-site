@@ -4,8 +4,7 @@ const SITE = {
   discord: "https://discord.gg/n89SnaBfVC",
   email: "support@playrustaholic.com",
   business: "contact@playrustaholic.com",
-  ip: "66.51.99.157:28010",
-  battlemetrics: "42620734" // the number at the end of the server's BattleMetrics link
+  ip: "66.51.99.157:28010"
 };
 
 const $ = (s, el = document) => el.querySelector(s);
@@ -49,19 +48,19 @@ function fill() {
   });
 }
 
-// Live player count from BattleMetrics (free, no key). Stays quiet if it can't be reached.
+// Live player count. The game server writes status.json (players, max, when) every few minutes.
+// If it hasn't written in 40 minutes, the server is probably down or restarting.
 function status() {
   const els = $$(".status");
   if (!els.length) return;
-  fetch(`https://api.battlemetrics.com/servers/${SITE.battlemetrics}`)
+  fetch("/status.json?t=" + Date.now(), { cache: "no-store" })
     .then(r => r.ok ? r.json() : Promise.reject())
-    .then(data => {
-      const s = data.data;
-      if (!s) return;
-      const a = s.attributes, online = a.status === "online";
+    .then(s => {
+      if (!s || typeof s.players !== "number") return;
+      const fresh = s.updated && (Date.now() / 1000 - s.updated) < 40 * 60;
       els.forEach(el => {
-        el.classList.toggle("on", online);
-        $(".label", el).textContent = online ? `${a.players} / ${a.maxPlayers} playing now` : "Server is restarting";
+        el.classList.toggle("on", !!fresh);
+        $(".label", el).textContent = fresh ? `${s.players} / ${s.max} playing now` : "Server is restarting";
       });
     })
     .catch(() => {});
