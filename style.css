@@ -142,7 +142,26 @@ section.block.shade { background: #151d20; border-top: 1px solid var(--line); bo
 /* Server card (home) */
 .server { display: grid; grid-template-columns: 1.2fr 1fr; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: var(--plate); }
 
-.server .art { background: #141a1c url(banner.png) center / contain no-repeat; align-self: stretch; min-height: 220px; border-right: 1px solid var(--line); }
+.server .art {
+  align-self: stretch; min-height: 220px; border-right: 1px solid var(--line);
+  padding: 40px 38px; display: flex; flex-direction: column; justify-content: center; gap: 34px;
+  /* blueprint paper: faint grid with a stronger line every 5 squares */
+  background-color: #141c1f;
+  background-image:
+    linear-gradient(rgba(143,195,214,.09) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(143,195,214,.09) 1px, transparent 1px),
+    linear-gradient(rgba(143,195,214,.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(143,195,214,.035) 1px, transparent 1px);
+  background-size: 120px 120px, 120px 120px, 24px 24px, 24px 24px;
+}
+.art-mark { border-left: 5px solid var(--copper); padding-left: 18px; }
+.art-name { display: block; font-family: var(--display); font-weight: 800; font-size: clamp(2.6rem, 5vw, 4.2rem); line-height: .9; text-transform: uppercase; color: var(--ink); }
+.art-tag { display: block; margin-top: 10px; font-family: var(--display); font-weight: 700; font-size: 1.35rem; color: var(--copper-hi); text-transform: uppercase; letter-spacing: .02em; }
+.art-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px 28px; margin: 0; }
+.art-grid div { border-top: 1px solid rgba(143,195,214,.25); padding-top: 12px; }
+.art-grid dt { font-weight: 700; color: var(--ink); margin-bottom: 4px; }
+.art-grid dd { margin: 0; color: var(--dim); font-size: .95rem; line-height: 1.45; }
+@media (max-width: 560px) { .art-grid { grid-template-columns: 1fr; } .server .art { padding: 30px 24px; } }
 .server .info { padding: 34px; display: flex; flex-direction: column; gap: 14px; }
 .server ul { list-style: none; color: var(--dim); }
 .server li { padding: 4px 0 4px 20px; position: relative; }
